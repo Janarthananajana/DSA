@@ -13,6 +13,7 @@ class Solution {
         if(a!=0) countChar++;
        }
        int del = countChar-k;
+       if (countChar == k) return 0;
        int countdelChar =0;
        for(int i=0;i<ch.length;i++)
        {
