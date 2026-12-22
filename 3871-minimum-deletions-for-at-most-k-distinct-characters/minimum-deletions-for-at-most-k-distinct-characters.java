@@ -5,7 +5,7 @@ class Solution {
        {
          ch[ch1-'a']++;
        }
-       Arrays.sort(ch);
+       
        
        int countChar = 0;
        for(int a:ch)
@@ -15,6 +15,7 @@ class Solution {
        int del = countChar-k;
        if (countChar == k) return 0;
        int countdelChar =0;
+       Arrays.sort(ch);
        for(int i=0;i<ch.length;i++)
        {
          if(ch[i]!=0 && del>0)
